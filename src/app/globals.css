@@ -24,3 +24,9 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.loginButton {
+  width: fit-content;
+  background-color: red;
+  cursor: pointer;
+}
